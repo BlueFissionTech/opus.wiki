@@ -71,7 +71,8 @@ You’ll need to set up a local development environment that includes PHP, a dat
      ```
 
 - **WAMP (Windows):**
-  1. Download and install WAMP from [WAMPServer](https://www.wampserver.com/en/).
+  1. Download and install WAMP from [WAMPServer](https://www.wampserver.com/en/) - alt link via [Aviatechno](https://wampserver.aviatechno.net/).
+    - WAMP, as of v3.3.6, requires [VC Redist Update 5](https://support.microsoft.com/en-us/topic/update-for-visual-c-2013-redistributable-package-d8ccd6a5-4e26-c290-517b-8da6cfdf4f10).
   2. WAMP includes PHP, MySQL, and Apache bundled together, so you won’t need to install them separately.
   3. After installation, open the WAMP control panel and start all services.
 
