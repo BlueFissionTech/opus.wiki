@@ -204,7 +204,12 @@ The Blue Fission Opus framework is a powerful tool built in PHP and JavaScript t
 - **WISE:** A command-line shell for LLM AI and users to communicate and collaborate.
 - **BlueCore:** The core, updateable files for the Opus framework.
 
-**Cloning the Repository:**
+**Create a Project Repository:**
+1. Go to github.com or whatever version control host you prefer.
+2. Create a new repository for your project.
+3. Remember the name of your repo.
+
+**Cloning the Framework Repository:**
 1. Open your terminal and navigate to the directory where you want to clone the Opus framework.
 2. Run the following command:
    ```bash
